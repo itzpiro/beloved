@@ -106,7 +106,18 @@ export default function MainContent() {
                             label="As Confidant Friends"
                         />
                     </motion.div>
+                    <motion.div
+                        initial={{ opacity: 0, x: -20 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ duration: 0.5, delay: 0.6 }}
+>
+                        <TimeCounter
+                            startDate="2026-12-14"
+                            label="As Sure Couple"
+                            />
+                    </motion.div>
                 </div>
+
                 <motion.div
                     className="mt-6"
                     initial={{ opacity: 0, scale: 0.8 }}
